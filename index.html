@@ -59,7 +59,7 @@ h2{font-size:18px;margin:22px 0 10px;font-weight:800}
 .no{flex:none;width:44px;height:44px;border-radius:12px;background:var(--pri2);color:var(--pri);display:grid;place-items:center;font-weight:800;font-size:17px}
 .mid{flex:1}
 .mid b{display:block;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
-.mid small{color:var(--mut);font-size:13px;white-space:nowrap}
+.mid small{display:block;color:var(--mut);font-size:13px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
 .chip{flex:none;font-size:13px;font-weight:700;padding:5px 10px;border-radius:99px;white-space:nowrap}
 .mid small.cat{display:block;white-space:normal;color:var(--ink);background:var(--waitbg);border-radius:8px;padding:3px 8px;margin-top:4px;font-size:13px}
 .tokic{background:var(--waitbg);color:var(--wait)}
@@ -70,8 +70,9 @@ h2{font-size:18px;margin:22px 0 10px;font-weight:800}
 .lnk.arm{color:#fff;background:var(--bad);border-radius:8px;padding:6px 8px}
 .qn{display:flex;flex-wrap:wrap;gap:6px;margin-top:8px}
 .qn button{border:1px solid var(--line);background:var(--bg);border-radius:99px;padding:8px 12px;font-weight:700;font-size:14px;cursor:pointer;min-height:40px}
-.chips{flex:none;display:flex;flex-direction:row;align-items:center;gap:6px}
-.chip.ambil{font-size:12px;padding:6px 10px;border:1px dashed currentColor;cursor:pointer}
+.chips{flex:none;display:flex;flex-direction:row;align-items:center;gap:4px;align-self:flex-start;margin-top:2px}
+.chips .chip{font-size:11px;padding:3px 8px}
+.chips .chip.ambil{font-size:11px;padding:2px 7px;border:1px dashed currentColor;cursor:pointer}
 .c-ok{background:var(--okbg);color:var(--ok)}.c-bad{background:var(--badbg);color:var(--bad)}.c-wait{background:var(--waitbg);color:var(--wait)}.c-off{background:var(--line);color:var(--mut)}
 .doors{display:grid;grid-template-columns:repeat(auto-fill,minmax(150px,1fr));gap:10px}
 .door{background:var(--card);border:1px solid var(--line);border-radius:16px;padding:12px;cursor:pointer;text-align:left;display:flex;flex-direction:column;gap:6px}
